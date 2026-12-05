@@ -1,0 +1,1216 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f88359f8-2625-42f3-b2b6-c767dbe7a2a6")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 100.33 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "29945989-a8e9-4f4c-b40a-f516ea243bca")
+	)
+	(junction
+		(at 59.69 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f6c40c5-a214-48d9-a857-97993e0f5c79")
+	)
+	(junction
+		(at 59.69 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a666468-2b96-4ede-b040-b09ff2552fbb")
+	)
+	(junction
+		(at 100.33 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e649b744-4f18-47f9-a39c-d6e2ba4a5ed7")
+	)
+	(wire
+		(pts
+			(xy 100.33 45.72) (xy 148.59 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20888ebc-c2ac-4072-b9ad-ca6ac005e4b4")
+	)
+	(wire
+		(pts
+			(xy 86.36 66.04) (xy 100.33 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a12e81-7370-4a79-b963-8f30f452d344")
+	)
+	(wire
+		(pts
+			(xy 86.36 62.23) (xy 100.33 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26213f75-b1be-4180-b22e-f8ece5f2c72b")
+	)
+	(wire
+		(pts
+			(xy 46.99 73.66) (xy 100.33 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b6581f-97ae-4c3b-8c20-5832688c70ad")
+	)
+	(wire
+		(pts
+			(xy 59.69 50.8) (xy 100.33 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b45b162-4783-457c-8d36-70209d771184")
+	)
+	(wire
+		(pts
+			(xy 130.81 74.93) (xy 148.59 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54788b30-96dc-4d68-a866-1a5a75b0c1dc")
+	)
+	(wire
+		(pts
+			(xy 46.99 50.8) (xy 59.69 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "578df37c-849c-4374-bd0d-6e308738b05c")
+	)
+	(wire
+		(pts
+			(xy 46.99 85.09) (xy 100.33 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed84c98-aa5a-4d43-b768-338f1cd98081")
+	)
+	(wire
+		(pts
+			(xy 59.69 35.56) (xy 100.33 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875becf2-de86-4afb-9285-f4a9ef6a8e84")
+	)
+	(wire
+		(pts
+			(xy 100.33 40.64) (xy 148.59 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aebb3b9-4be3-4207-8e8c-e88c2b4811bc")
+	)
+	(wire
+		(pts
+			(xy 46.99 77.47) (xy 100.33 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1155ae3-c2d5-4010-8691-6102a2bc5806")
+	)
+	(wire
+		(pts
+			(xy 86.36 54.61) (xy 100.33 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a75180dd-9810-4bb3-874b-fbc7497988e2")
+	)
+	(wire
+		(pts
+			(xy 86.36 58.42) (xy 100.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a880ae0e-554b-4ba3-a55f-c7488afc38e8")
+	)
+	(wire
+		(pts
+			(xy 46.99 35.56) (xy 59.69 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b84e92b1-05fc-43a8-bdc2-9f436bb28301")
+	)
+	(wire
+		(pts
+			(xy 46.99 45.72) (xy 100.33 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfbc736a-fc32-4ecb-85ae-98da305d4d33")
+	)
+	(wire
+		(pts
+			(xy 46.99 81.28) (xy 100.33 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0a5bf44-e334-42b1-9ea5-bd41bd367fa6")
+	)
+	(wire
+		(pts
+			(xy 46.99 40.64) (xy 100.33 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca36072f-6819-4a5e-8063-2c1c86a363cb")
+	)
+	(wire
+		(pts
+			(xy 130.81 78.74) (xy 148.59 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cea4f0ab-9bd1-42af-be1f-308991e1f151")
+	)
+	(wire
+		(pts
+			(xy 130.81 53.34) (xy 148.59 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d804edb1-95c3-4770-b2ba-c4e93226b1fa")
+	)
+	(wire
+		(pts
+			(xy 130.81 49.53) (xy 148.59 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e92f3054-5fb2-4755-8cfb-b20455e406f4")
+	)
+	(wire
+		(pts
+			(xy 86.36 69.85) (xy 100.33 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8c6fa33-720e-4353-b846-7b34bf8ec76d")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 49.53 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0869d02e-1b4a-4007-857b-13f1173945b4")
+		(property "Reference" "H3"
+			(at 52.07 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 52.07 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 49.53 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 49.53 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 49.53 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "546210e7-2315-4120-971b-93bcd67124ab")
+		(property "Reference" "H1"
+			(at 52.07 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 52.07 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 49.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 49.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 49.53 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62da692a-eee3-4771-b806-1ac79c136675")
+		(property "Reference" "H2"
+			(at 52.07 118.1099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 52.07 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 49.53 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 49.53 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 49.53 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f927de4-4bd2-4fd7-ae02-01f53da3f668")
+		(property "Reference" "H4"
+			(at 52.07 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 52.07 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 148.59 26.67)
+		(size 21.59 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "452bbcf2-f062-4d28-a7bd-a2b05964351e")
+		(property "Sheetname" "Power_Stage_DPT"
+			(at 148.59 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_Power_Stage_DPT.kicad_sch"
+			(at 148.59 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "COM_HS" input
+			(at 148.59 40.64 180)
+			(uuid "78fa8133-4684-4f1d-98b8-66b920dd7bde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COM_LS" input
+			(at 148.59 45.72 180)
+			(uuid "f15c4a94-a284-4c9f-a245-f8be03a2cedf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRAIN_HS" input
+			(at 148.59 74.93 180)
+			(uuid "97473f9d-014f-4d9d-8deb-c3b6d2092c40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRAIN_LS" input
+			(at 148.59 78.74 180)
+			(uuid "19766b0e-bab6-43a2-9143-6fd66063a3f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GATE_HS" input
+			(at 148.59 49.53 180)
+			(uuid "abc94f87-3ec6-4560-8db6-5cbb2ecaf742")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GATE_LS" input
+			(at 148.59 53.34 180)
+			(uuid "1ac8984c-4dfe-47d8-a938-4543bbbd72cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 26.67)
+		(size 20.32 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5b5e16c6-9827-4ddf-a30d-957a292d8fb8")
+		(property "Sheetname" "Power_Tree"
+			(at 26.67 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Power_Tree.kicad_sch"
+			(at 26.67 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V_LOG" input
+			(at 46.99 35.56 0)
+			(uuid "3184c34b-3586-4510-88eb-f25ffc3ce68d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COM_HS" input
+			(at 46.99 40.64 0)
+			(uuid "75589091-e206-44e9-836e-01cb755c650c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COM_LS" input
+			(at 46.99 45.72 0)
+			(uuid "bd0a2c65-ab72-41cd-8674-d57d5fabfeac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 46.99 50.8 0)
+			(uuid "8395aa03-399b-4a2b-82e3-7b0c4e60bda1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_HS" input
+			(at 46.99 73.66 0)
+			(uuid "8b433805-47aa-469d-80e4-3e5f6c7169e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VDD_LS" input
+			(at 46.99 77.47 0)
+			(uuid "a3e2826d-1136-4023-97b6-f4c394925274")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VEE_HS" input
+			(at 46.99 81.28 0)
+			(uuid "442ab9bc-6816-411e-921e-e300e43d72b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VEE_LS" input
+			(at 46.99 85.09 0)
+			(uuid "b8eda37b-67b3-485a-bf0f-6110252e83ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 26.67)
+		(size 26.67 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7716eac9-9951-40c0-9fe3-8e7b552a4fb9")
+		(property "Sheetname" "Logic_Fault"
+			(at 59.69 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_Logic_Fault.kicad_sch"
+			(at 59.69 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V_LOG" input
+			(at 59.69 35.56 180)
+			(uuid "bca71b3a-af3b-4da0-8752-e3a47a610e7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FLT_N" input
+			(at 86.36 54.61 0)
+			(uuid "96ce6708-129a-4275-83b6-393162047a79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 59.69 50.8 180)
+			(uuid "2d7c3e4d-eb82-4be4-a1e6-d98d2f385dd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_HS_GATED" input
+			(at 86.36 66.04 0)
+			(uuid "7d5fae1d-2684-41d1-b6af-f14581ccfd63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_LS_GATED" input
+			(at 86.36 69.85 0)
+			(uuid "bf00b614-3202-4f95-a0cf-fd6323877b43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RDY_ALL" input
+			(at 86.36 58.42 0)
+			(uuid "1d354342-b43e-4efa-8d60-45c0014b4ac6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RST_EN" input
+			(at 86.36 62.23 0)
+			(uuid "8f4f9a8c-cdb4-47eb-90e6-d3eccb5029e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 26.67)
+		(size 30.48 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9b92ff0d-fb46-4836-a22f-740e70f7d2d9")
+		(property "Sheetname" "Gate_Drivers"
+			(at 100.33 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Gate_Drivers.kicad_sch"
+			(at 100.33 89.4846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+5V_LOG" input
+			(at 100.33 35.56 180)
+			(uuid "c8c288ea-ce28-448d-8dde-59e319b1b751")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COM_HS" input
+			(at 100.33 40.64 180)
+			(uuid "1035d22f-860f-4d78-82e4-d2c76bc734ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COM_LS" input
+			(at 100.33 45.72 180)
+			(uuid "d6048f70-08e5-485d-b75e-2429a38f3c1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRAIN_HS" input
+			(at 130.81 74.93 0)
+			(uuid "8a713c8f-01d2-4b22-8d21-d7511897dda4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DRAIN_LS" input
+			(at 130.81 78.74 0)
+			(uuid "39686e30-8c8d-4aa9-9c02-085bb631b4a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FLT_N" input
+			(at 100.33 54.61 180)
+			(uuid "0e40a543-bf30-47b4-96ef-dc70eef6f3fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GATE_HS" input
+			(at 130.81 49.53 0)
+			(uuid "53bbe295-2329-4e9c-ae18-2ac5f1a9814e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GATE_LS" input
+			(at 130.81 53.34 0)
+			(uuid "1c204d56-774e-4713-9bc2-c536e2e98007")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" input
+			(at 100.33 50.8 180)
+			(uuid "ca81a9b1-8559-446f-ab3b-79cd1f961bae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_HS_GATED" input
+			(at 100.33 66.04 180)
+			(uuid "fbce4461-6963-43b4-b4dd-bb4eef6e1dcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_LS_GATED" input
+			(at 100.33 69.85 180)
+			(uuid "6119bf2e-3612-4fae-aeb0-fd68ec319868")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RDY_ALL" input
+			(at 100.33 58.42 180)
+			(uuid "3f5154ab-e050-4d81-be8f-1cfd8cca1e4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "RST_EN" input
+			(at 100.33 62.23 180)
+			(uuid "111825d5-7c0e-4a9b-836e-2604e784c9aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_HS" input
+			(at 100.33 73.66 180)
+			(uuid "98d1e51d-726d-462b-8a49-1ef51dc2fa8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VDD_LS" input
+			(at 100.33 77.47 180)
+			(uuid "28dc1265-93c4-4213-bb39-44fdc9b1bbb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VEE_HS" input
+			(at 100.33 81.28 180)
+			(uuid "9b4b862c-6649-4044-95b8-acac907eabf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VEE_LS" input
+			(at 100.33 85.09 180)
+			(uuid "1b9ea809-25a3-461c-ba82-214bd1418f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Gate Driver"
+				(path "/f88359f8-2625-42f3-b2b6-c767dbe7a2a6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

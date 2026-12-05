@@ -1,0 +1,21 @@
+# KiCad temporary & backup files
+*-backups/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+fp-info-cache
+*.lck
+~*.lck
+
+# LTspice simulation outputs
+*.raw
+*.log
+*.fft
+*.op.raw
+*.net
+
+# OS & Word temp files
+.DS_Store
+Thumbs.db
+~$*.docx

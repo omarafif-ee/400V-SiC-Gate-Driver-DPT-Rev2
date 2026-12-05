@@ -1,0 +1,32 @@
+(version 1)
+
+# 1. Primary-to-Secondary Reinforced Isolation (8.0 mm across all layers)
+(rule "PRI_TO_SEC_8MM"
+  (constraint clearance (min 7.2mm))
+  (condition "A.NetClass == 'PRI_LV' && (B.NetClass == 'HS_DRV' || B.NetClass == 'LS_DRV' || B.NetClass == 'HV_BUS' || B.NetClass == 'HV_SW' || B.NetClass == 'LV_SRC')"))
+
+# 2. High-Side Driver to Low-Side Driver & HV Bus Barrier (4.0 mm across all layers)
+(rule "HS_TO_LS_DRV_4MM"
+  (constraint clearance (min 4.0mm))
+  (condition "A.NetClass == 'HS_DRV' && (B.NetClass == 'LS_DRV' || B.NetClass == 'HV_BUS' || B.NetClass == 'LV_SRC')"))
+
+# 3. Low-Side Driver to High-Voltage Bus/Switch Node (3.0 mm)
+(rule "LS_DRV_TO_HV_3MM"
+  (constraint clearance (min 3.0mm))
+  (condition "A.NetClass == 'LS_DRV' && (B.NetClass == 'HV_BUS' || B.NetClass == 'HV_SW')"))
+
+# 4. HV Power-to-Power Clearance: 2.5 mm Outer, 1.0 mm Inner (FR-4)
+(rule "HV_PWR_OUTER_2.5MM"
+  (layer outer)
+  (constraint clearance (min 2.5mm))
+  (condition "((A.NetClass == 'HV_BUS' || A.NetClass == 'HV_SW') && (B.NetClass == 'HV_BUS' || B.NetClass == 'HV_SW')) || (A.NetClass == 'LV_SRC' && B.NetClass == 'HV_SW')"))
+
+(rule "HV_PWR_INNER_1.0MM"
+  (layer inner)
+  (constraint clearance (min 1.0mm))
+  (condition "((A.NetClass == 'HV_BUS' || A.NetClass == 'HV_SW') && (B.NetClass == 'HV_BUS' || B.NetClass == 'HV_SW')) || (A.NetClass == 'LV_SRC' && B.NetClass == 'HV_SW')"))
+
+# 5. Board Edge Clearance for All High-Voltage & Floating Domains
+(rule "HV_EDGE_CLEARANCE_3MM"
+  (constraint edge_clearance (min 3.0mm))
+  (condition "A.NetClass == 'HV_BUS' || A.NetClass == 'HV_SW' || A.NetClass == 'HS_DRV' || A.NetClass == 'LS_DRV' || A.NetClass == 'LV_SRC'"))
