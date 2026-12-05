@@ -13,11 +13,17 @@ This project is an improved revision (2.0) of a two-layer UCC21520 gate driver t
 
 ---
 
+## Design Motivation
+
+SiC MOSFETs are a newer type of transistor that can reduce losses by switching much faster than silicon IGBTs. The caveat is that fast switching makes the circuit highly sensitive to PCB parasitics. Basic 2-layer bootstrap drivers (like Rev 1.0) are vulnerable to Miller-induced false turn-on, source-inductance ringing, and lack fast short-circuit protection—critical since SiC devices only survive a short circuit for ~2–3 µs. This board combines a low-inductance 4-layer smart gate driver with coaxial Double Pulse Test (DPT) ports to safely characterize switching losses, overshoot, and fault protection before converter integration.
+
+---
+
 ## System Block Diagram
 
 ![System Block Diagram](Images/02_System_Block_Diagram.png)
 
-The 5 V control logic (PWM conditioning, ~100 ns dead-time, and fault lockout) is separated from the 400 V power stage by an 8.0 mm all-layer isolation barrier crossed only by the two UCC21750 drivers and two R12P21503D DC-DC converters. On the secondary side, each driver switches its C3M0060065K MOSFET at +15 V / −3 V while monitoring Vds through a DESAT network, and the low-side device is instrumented with a coaxial shunt and MMCX/BNC probe ports.
+The 5 V control logic (PWM conditioning, ~100 ns dead-time, and fault lockout) is separated from the 400 V power stage by an 8.0 mm all-layer isolation barrier crossed only by the two UCC21750 drivers and two R12P21503D DC-DC converters. On the secondary side, each driver switches its C3M0060065K MOSFET at +15 V / −3 V while monitoring V<sub>DS</sub> through a DESAT network, and the low-side device is instrumented with a coaxial shunt and MMCX/BNC probe ports.
 
 ---
 
@@ -45,7 +51,7 @@ To control the gate drivers, external PWM signals can enter through J2 with 10 k
 
 The MOSFETs are driven by each UCC21750 through separate resistance paths (4.7 Ω – R16 and R19 for turn-on and 2.2 Ω – R17 and R20 for turn-off). The CLMPI pin is wired directly to the gate to clamp Miller current. 10 kΩ pull-down resistors (R26 and R27) ensure the gates are off when unpowered. Short-circuit protection is also present: each DESAT pin gets a 56 pF C0G blanking capacitor, a BAT54WS diode, a 1 kΩ resistor, and two series 1200 V STTH112A diodes to sense the MOSFET drain. Two 2-pin jumpers (J5 and J6) disable DESAT while DPT is conducted.
 
-Moving on to the power stage, the 400 V bus is stabilized by 20 µF / 600 V film capacitors (C30 and C31) and four 100 nF / 630 V ceramic capacitors (C32–C35). Four series 33 kΩ bleeder resistors (R22–R25) are also present (100 V experienced by each). For high precision measurement, a 0.1 Ω coaxial shunt (R28, SDN-414-10) probes the low-side drain current; a vertical MMCX jack (J11) and a 500 Vrms BNC jack probe the low-side Vgs and Vds.
+Moving on to the power stage, the 400 V bus is stabilized by 20 µF / 600 V film capacitors (C30 and C31) and four 100 nF / 630 V ceramic capacitors (C32–C35). Four series 33 kΩ bleeder resistors (R22–R25) are also present (100 V experienced by each). For high precision measurement, a 0.1 Ω coaxial shunt (R28, SDN-414-10) probes the low-side drain current; a vertical MMCX jack (J11) and a 500 Vrms BNC jack probe the low-side V<sub>GS</sub> and V<sub>DS</sub>.
 
 ### 2. Four-Layer PCB Layout
 
@@ -59,7 +65,7 @@ To avoid adding stray capacitance, the inner and bottom copper planes are cut ou
 
 ![Zoomed Gate Drive Layout](Images/08_Gate_Drive_Zoom.png)
 
-The gate drive traces (turn-on, turn-off, and CLMPI) run directly to the MOSFET gates on the top layer with no vias, sitting right above their Layer 2 return planes (COM_HS and COM_LS). On the low-side switch (Q4), COM_LS connects only to the Kelvin source pin (Pin 3) and the Vgs MMCX shield, keeping it separate from GNDPWR. Finally, the Vds BNC shield (J12) links to the top of the current shunt (S2_P) instead of GNDPWR so the voltage drop across the shunt does not influence the Vds measurement.
+The gate drive traces (turn-on, turn-off, and CLMPI) run directly to the MOSFET gates on the top layer with no vias, sitting right above their Layer 2 return planes (COM_HS and COM_LS). On the low-side switch (Q4), COM_LS connects only to the Kelvin source pin (Pin 3) and the V<sub>GS</sub> MMCX shield, keeping it separate from GNDPWR. Finally, the V<sub>DS</sub> BNC shield (J12) links to the top of the current shunt (S2_P) instead of GNDPWR so the voltage drop across the shunt does not influence the V<sub>DS</sub> measurement.
 
 ---
 
@@ -77,19 +83,19 @@ The half-bridge and DESAT network were simulated in LTspice 26.1 using Wolfspeed
 
 | Objective | Achieved result |
 | :--- | :--- |
-| 1. Keep turn-off overshoot within the 650 V MOSFET rating | Peak Vds reached 498.8 V (+98.8 V overshoot) at 98.2 V/ns and −3.47 A/ns, leaving 151.2 V of margin. |
-| 2. Evaluate switching losses at 400 V / 20 A | Simulated Eoff was 10.49 µJ and Eon was 30.71 µJ (41.20 µJ total, or 4.12 W per device at 100 kHz), with a 37.70 A turn-on current peak. |
-| 3. Prevent Miller-induced false turn-on on the high side | Without the Active Miller Clamp, Vgs peaked at +2.46 V (above the ~2.1 V threshold). With the clamp engaged, the peak stayed at −0.27 V. |
-| 4. Verify DESAT noise margin during normal switching | At 20 A, V_DESAT clamped at 2.82 V, well below the 9.0 V trip threshold. |
-| 5. Verify DESAT short-circuit response time | Under a 100 nH hard short circuit, V_DESAT crossed 9.0 V in 238.7 ns, clearing in under 1 µs with driver delay and 400 mA soft turn-off. |
+| 1. Keep turn-off overshoot within the 650 V MOSFET rating | Peak V<sub>DS</sub> reached 498.8 V (+98.8 V overshoot) at 98.2 V/ns and −3.47 A/ns, leaving 151.2 V of margin. |
+| 2. Evaluate switching losses at 400 V / 20 A | Simulated E<sub>off</sub> was 10.49 µJ and E<sub>on</sub> was 30.71 µJ (41.20 µJ total, or 4.12 W per device at 100 kHz), with a 37.70 A turn-on current peak. |
+| 3. Prevent Miller-induced false turn-on on the high side | Without the Active Miller Clamp, V<sub>GS</sub> peaked at +2.46 V (above the ~2.1 V threshold). With the clamp engaged, the peak stayed at −0.27 V. |
+| 4. Verify DESAT noise margin during normal switching | At 20 A, V<sub>DESAT</sub> clamped at 2.82 V, well below the 9.0 V trip threshold. |
+| 5. Verify DESAT short-circuit response time | Under a 100 nH hard short circuit, V<sub>DESAT</sub> crossed 9.0 V in 238.7 ns, clearing in under 1 µs with driver delay and 400 mA soft turn-off. |
 
-The simulation confirms that the gate drive, Miller clamping, and DESAT timing meet their targets under the modeled parasitics, though physical fabrication and bench testing are still needed to verify real-world ringing and thermal behaviour.
+Before proceeding with PCB fabrication, the LTspice simulations indicate that the half-bridge can switch safely at 400 V / 20 A. The power loop keeps V<sub>DS</sub> overshoot well under the 650 V device rating, the Active Miller Clamp prevents high-side shoot-through, and the DESAT network clears a hard short circuit comfortably within SiC's ~2–3 µs withstand limit. The switching energies recorded during turn-on and turn-off also provide the baseline thermal load for each MOSFET to analyze efficiency and size heatsinks. To verify real-world ringing and thermal behaviour, physical fabrication and bench testing still need to be done.
 
 ---
 
 ## Selected Bill of Materials (BOM)
 
-The table below lists the core power, driver, protection, and probing components. The complete 102-component BOM is available in [`Fabrications/BOM_Rev2.csv`](Fabrication/BOM_Rev2.csv).
+The table below lists the core power, driver, protection, and probing components. The complete 102-component BOM is available in [`Fabrications/BOM_Gate_Driver.csv`](Fabrications/BOM_Gate_Driver.csv).
 
 | Ref. | Qty. | Value / Role | Footprint | Manufacturer | Part Number (MPN) |
 | :--- | :---: | :--- | :--- | :--- | :--- |
@@ -103,13 +109,22 @@ The table below lists the core power, driver, protection, and probing components
 | D7, D9, D11, D12 | 4 | 1200 V ultrafast DESAT diode | SMA | STMicroelectronics | STTH112A |
 | R16, R19 / R17, R20 | 4 | 4.7 Ω (on) / 2.2 Ω (off) gate resistor | 1206 SMD | Pulse-rated | — |
 | R28 | 1 | 0.1 Ω coaxial current shunt | Radial coax | T&M Research | SDN-414-10 |
-| J11 | 1 | Vertical MMCX jack (Vgs) | THT MMCX | Molex | 0734151471 |
-| J12 | 1 | 500 Vrms vertical BNC jack (Vds) | THT BNC | Amphenol RF | 112404 |
+| J11 | 1 | Vertical MMCX jack (V<sub>GS</sub>) | THT MMCX | Molex | 0734151471 |
+| J12 | 1 | 500 Vrms vertical BNC jack (V<sub>DS</sub>) | THT BNC | Amphenol RF | 112404 |
 
 ---
 
 ## Design Limitations and Possible Improvements
 
 1. All switching and fault results are currently based on LTspice simulation; the board has not yet been fabricated or hardware-validated.
-2. Heatsinks were omitted from the DPT layout to allow the Vgs MMCX jack (J11) to be placed directly beside Q4. Average power during pulsed testing is negligible, so this is acceptable. Continuous 100 kHz operation will require electrically isolated or floating clip-on TO-247 heatsinks, as the C3M0060065K back tab is connected to Drain.
+2. Heatsinks were omitted from the DPT layout to allow the V<sub>GS</sub> MMCX jack (J11) to be placed directly beside Q4. Average power during pulsed testing is negligible, so this is acceptable. Continuous 100 kHz operation will require electrically isolated or floating clip-on TO-247 heatsinks, as the C3M0060065K back tab is connected to Drain.
 3. The SDN-414-10 coaxial shunt is a specialized component with higher cost and longer lead time. For initial low-cost bring-up, the shunt footprint can be bridged with a short copper strap, with drain current measured using an external current probe.
+
+---
+
+## Applications
+
+* **SiC Device Characterization (DPT):** Measuring switching energy (E<sub>on</sub>, E<sub>off</sub>), voltage overshoot, and gate-resistor trade-offs for 650 V TO-247-4 SiC MOSFETs.
+* **Gate-Drive & Protection Validation:** Benchmarking Active Miller Clamp immunity and DESAT short-circuit response in a controlled lab setup.
+* **400 V Power Converters:** The isolated half-bridge and smart gate-driver stage serves as a building block for EV traction inverters, onboard chargers (OBCs), solar inverters, and high-frequency DC-DC converters (with appropriate heatsinking).
+```[cite: 4]
