@@ -1,6 +1,6 @@
 # 400 V SiC Half-Bridge Gate Driver & Double Pulse Test Board (Rev 2.0)
 
-![PCB 3D Render](images/01_PCB_3D_Iso.png)
+![PCB 3D Render](Images/01_PCB_3D_Iso.png)
 
 ## Overview
 
@@ -15,7 +15,7 @@ This project is an improved revision (2.0) of a two-layer UCC21520 gate driver t
 
 ## System Block Diagram
 
-![System Block Diagram](images/02_System_Block_Diagram.png)
+![System Block Diagram](Images/02_System_Block_Diagram.png)
 
 The 5 V control logic (PWM conditioning, ~100 ns dead-time, and fault lockout) is separated from the 400 V power stage by an 8.0 mm all-layer isolation barrier crossed only by the two UCC21750 drivers and two R12P21503D DC-DC converters. On the secondary side, each driver switches its C3M0060065K MOSFET at +15 V / −3 V while monitoring Vds through a DESAT network, and the low-side device is instrumented with a coaxial shunt and MMCX/BNC probe ports.
 
@@ -49,7 +49,7 @@ Moving on to the power stage, the 400 V bus is stabilized by 20 µF / 600 V film
 
 ### 2. Four-Layer PCB Layout
 
-![2D PCB Floorplan](images/07_PCB_Floorplan.png)
+![2D PCB Floorplan](Images/07_PCB_Floorplan.png)
 
 The board is organized left to right from the 12 V/5 V logic to the 400 V power stage. An 8.0 mm copper-free gap is maintained through all four layers between the primary and secondary sides, upon which only U2, U3, U6, and U7 are allowed to sit. The high-side and low-side gate driver sections similarly have a 4.0 mm all-layer horizontal gap.
 
@@ -57,7 +57,7 @@ As a major improvement from rev 1.0, the power loop inductance is drastically re
 
 To avoid adding stray capacitance, the inner and bottom copper planes are cut out beneath the switch node (SW) and under the four STTH112A DESAT diodes. On the bottom layer, the GNDPWR pour is kept clear of the +400 V M4 lug (J7) so a metal nut or washer does not unintentionally short to ground when tightened.
 
-![Zoomed Gate Drive Layout](images/08_Gate_Drive_Zoom.png)
+![Zoomed Gate Drive Layout](Images/08_Gate_Drive_Zoom.png)
 
 The gate drive traces (turn-on, turn-off, and CLMPI) run directly to the MOSFET gates on the top layer with no vias, sitting right above their Layer 2 return planes (COM_HS and COM_LS). On the low-side switch (Q4), COM_LS connects only to the Kelvin source pin (Pin 3) and the Vgs MMCX shield, keeping it separate from GNDPWR. Finally, the Vds BNC shield (J12) links to the top of the current shunt (S2_P) instead of GNDPWR so the voltage drop across the shunt does not influence the Vds measurement.
 
@@ -65,11 +65,11 @@ The gate drive traces (turn-on, turn-off, and CLMPI) run directly to the MOSFET 
 
 ## LTspice Simulation
 
-![LTspice Schematic](images/03_LTspice_Schematic.png)
+![LTspice Schematic](Images/03_LTspice_Schematic.png)
 
-![Turn-Off Waveform](images/04_Turn_Off_Zoom.png)
-![Turn-On and Miller Clamp Waveform](images/05_Turn_On_Miller.png)
-![DESAT Fault Waveform](images/06_DESAT_Fault.png)
+![Turn-Off Waveform](Images/04_Turn_Off_Zoom.png)
+![Turn-On and Miller Clamp Waveform](Images/05_Turn_On_Miller.png)
+![DESAT Fault Waveform](Images/06_DESAT_Fault.png)
 
 The half-bridge and DESAT network were simulated in LTspice 26.1 using Wolfspeed's C3M0060065K model at 400 V DC and 20 A. Lumped parasitics were added for the bus and shunt loop (10 nH positive bus, 10 nH negative bus, 2 nH shunt), capacitor ESR/ESL, and 3 nH on the gate traces. The Double Pulse Test used a 200 µH load inductor, and the short-circuit DESAT check reduced the load inductance to 100 nH.
 
