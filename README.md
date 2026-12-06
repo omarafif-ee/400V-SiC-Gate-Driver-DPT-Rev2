@@ -6,10 +6,9 @@
 
 **Objective:** To design a four-layer PCB for an isolated 400 V SiC MOSFET half-bridge gate driver and Double Pulse Test (DPT) evaluation board based on the UCC21750. The board integrates bipolar gate drive, short-circuit protection, and coaxial probing. The PCB layout was completed and DRC-checked in KiCad, and the switching and fault behaviour was verified through LTspice simulation.
 
-This project is an improved revision (2.0) of a two-layer UCC21520 gate driver that I designed earlier. It upgrades from a bootstrap +15 V / 0 V supply and 3-pin MOSFETs to a four-layer board with isolated +15 V / −3 V bipolar supplies (R12P21503D), 4-pin Kelvin-source SiC MOSFETs (C3M0060065K), smart drivers with Active Miller Clamp and DESAT protection (UCC21750), and built-in coaxial DPT probing ports.
+This project is an improved revision (2.0) of a [two-layer UCC21520 gate driver](https://github.com/omarafif-ee/400V-SiC-Half-Bridge-Driver) that I designed earlier. It upgrades from a bootstrap +15 V / 0 V supply and 3-pin MOSFETs to a four-layer board with isolated +15 V / −3 V bipolar supplies (R12P21503D), 4-pin Kelvin-source SiC MOSFETs (C3M0060065K), smart drivers with Active Miller Clamp and DESAT protection (UCC21750), and built-in coaxial DPT probing ports.
 
-📄 **[LTspice Verification Report (PDF)](Docs/SiC_Gate_Driver_Rev2_LTspice_Report.pdf)**  
-📄 **[PCB Layout & Isolation Report (PDF)](Docs/SiC_Gate_Driver_Rev2_PCB_Layout_Report.pdf)**
+📄 **[Technical Report (PDF)](Docs/SiC_Gate_Driver_Rev2_Technical_Report.pdf)**
 
 ---
 
@@ -127,4 +126,3 @@ The table below lists the core power, driver, protection, and probing components
 * **SiC Device Characterization (DPT):** Measuring switching energy (E<sub>on</sub>, E<sub>off</sub>), voltage overshoot, and gate-resistor trade-offs for 650 V TO-247-4 SiC MOSFETs.
 * **Gate-Drive & Protection Validation:** Benchmarking Active Miller Clamp immunity and DESAT short-circuit response in a controlled lab setup.
 * **400 V Power Converters:** The isolated half-bridge and smart gate-driver stage serves as a building block for EV traction inverters, onboard chargers (OBCs), solar inverters, and high-frequency DC-DC converters (with appropriate heatsinking).
-```[cite: 4]
