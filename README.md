@@ -123,6 +123,6 @@ The table below lists the core power, driver, protection, and probing components
 
 ## Applications
 
-* **SiC Device Characterization (DPT):** Measuring switching energy (E<sub>on</sub>, E<sub>off</sub>), voltage overshoot, and gate-resistor trade-offs for 650 V TO-247-4 SiC MOSFETs.
-* **Gate-Drive & Protection Validation:** Benchmarking Active Miller Clamp immunity and DESAT short-circuit response in a controlled lab setup.
-* **400 V Power Converters:** The isolated half-bridge and smart gate-driver stage serves as a building block for EV traction inverters, onboard chargers (OBCs), solar inverters, and high-frequency DC-DC converters (with appropriate heatsinking).
+* SiC Device Characterization (DPT): Measuring switching energy (E<sub>on</sub>, E<sub>off</sub>), voltage overshoot, and gate-resistor trade-offs for 650 V TO-247-4 SiC MOSFETs.
+* Gate-Drive & Protection Validation: Benchmarking Active Miller Clamp immunity and DESAT short-circuit response in a controlled lab setup.
+* 400 V Power Converters: The isolated half-bridge and smart gate-driver stage serves as a building block for EV traction inverters, onboard chargers (OBCs), solar inverters, and high-frequency DC-DC converters (with appropriate heatsinking).
